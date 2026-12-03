@@ -12,7 +12,7 @@ The workflow for acquiring satellite imagery via OpenEO is provided, which was u
 
 [👉 **See the length and period of the different time here**](./source/hydrology/data/intermediate/README.txt)
 
-[👉 **Scripts can be found here**](./source/analysis/hydrology/analysis/)
+[👉 **Scripts can be found here**](./source/hydrology/analysis/)
 
 ## Scripts
 
